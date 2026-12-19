@@ -1,0 +1,9 @@
+profile,drums,kick_N,stands,worst_lat_m,worst_z_m,worst_tilt_deg
+bundle8,56,0,True,0.0030,0.0014,1.9844
+bundle8,56,0.1,True,0.0047,0.0026,3.2151
+bundle8,56,0.2,True,0.0032,0.0013,3.5125
+bundle8,56,0.4,True,0.0027,0.0017,3.9638
+bundle12,84,0,False,0.0463,0.0095,9.5761
+bundle12,84,0.1,False,0.0463,0.0095,9.5761
+bundle12,84,0.2,False,0.0463,0.0095,9.5761
+bundle12,84,0.4,False,0.0463,0.0095,9.5761
